@@ -30,7 +30,7 @@
     "@types/react-dom": "^19.1.5",
     "@vitejs/plugin-react": "^4.5.2",
     "tailwindcss": "^4.1.8",
-    "terser": "^5.48.0",
+    "terser": "^5.51.3",
     "tsx": "^4.20.3",
     "typescript": "^5.8.3",
     "vite": "^6.4.4"
